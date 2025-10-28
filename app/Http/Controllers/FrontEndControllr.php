@@ -43,7 +43,7 @@ class FrontEndControllr extends Controller
     return response()->json($response);
   }
 }
-// checking
+// checked
 
 
 
